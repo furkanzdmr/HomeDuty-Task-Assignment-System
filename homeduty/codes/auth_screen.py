@@ -1,7 +1,3 @@
-"""
-Modern Dark Theme Kimlik Doğrulama Ekranları
-Minimalist ve Şık Tasarım
-"""
 import tkinter as tk
 from tkinter import messagebox, Canvas, ttk
 from config import Config
@@ -485,4 +481,5 @@ class ConnectionScreen:
             messagebox.showinfo("Başarılı", "Veritabanına bağlandı!")
             self.on_success()
         except Exception as e:
+
             messagebox.showerror("Bağlantı Hatası", str(e))
