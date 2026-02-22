@@ -1,6 +1,6 @@
 """
 Modern Dark Theme Ana Ekran
-Minimalist ve Şık Tasarım
+
 """
 import tkinter as tk
 from tkinter import ttk, messagebox, Canvas
@@ -1262,4 +1262,5 @@ class MainScreen:
                     self.root.destroy()
             except Exception as e:
                 print(f"Çıkış hatası: {e}")
+
                 self.root.destroy()
